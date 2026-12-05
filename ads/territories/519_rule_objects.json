@@ -1,0 +1,33 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for The Lost City of Amdapor (Hard).",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 519,
+      "ContentFinderConditionId": 140,
+      "ObjectKind": "EventObj",
+      "BaseId": 2006976,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Lost City of Amdapor (Hard): guardian statue."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 519,
+      "ContentFinderConditionId": 140,
+      "ObjectKind": "EventObj",
+      "BaseId": 2006977,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Lost City of Amdapor (Hard): guardian statue."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 519,
+      "ContentFinderConditionId": 140,
+      "ObjectKind": "EventObj",
+      "BaseId": 2006978,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Lost City of Amdapor (Hard): guardian statue."
+    }
+  ]
+}

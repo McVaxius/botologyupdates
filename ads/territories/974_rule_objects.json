@@ -1,0 +1,33 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for Ktisis Hyperboreia.",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 974,
+      "ContentFinderConditionId": 787,
+      "ObjectKind": "EventObj",
+      "BaseId": 2011715,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Ktisis Hyperboreia: Guide to Ktisis Hyperboreia."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 974,
+      "ContentFinderConditionId": 787,
+      "ObjectKind": "EventObj",
+      "BaseId": 2011716,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Ktisis Hyperboreia: observation journal."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 974,
+      "ContentFinderConditionId": 787,
+      "ObjectKind": "EventObj",
+      "BaseId": 2011717,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Ktisis Hyperboreia: Flying Life-forms: An Introduction."
+    }
+  ]
+}

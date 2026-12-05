@@ -1,0 +1,33 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for Akadaemia Anyder.",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 841,
+      "ContentFinderConditionId": 661,
+      "ObjectKind": "EventObj",
+      "BaseId": 2010691,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Akadaemia Anyder: visitor's guide."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 841,
+      "ContentFinderConditionId": 661,
+      "ObjectKind": "EventObj",
+      "BaseId": 2010692,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Akadaemia Anyder: visitor's guide."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 841,
+      "ContentFinderConditionId": 661,
+      "ObjectKind": "EventObj",
+      "BaseId": 2010693,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Akadaemia Anyder: research report."
+    }
+  ]
+}

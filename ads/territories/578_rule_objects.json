@@ -1,0 +1,60 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for The Great Gubal Library (Hard).",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 578,
+      "ContentFinderConditionId": 196,
+      "ObjectKind": "EventObj",
+      "BaseId": 2007490,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Great Gubal Library (Hard): The Boy and the Dragon Gay."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 578,
+      "ContentFinderConditionId": 196,
+      "ObjectKind": "EventObj",
+      "BaseId": 2007491,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Great Gubal Library (Hard): Of Loves Unrequited."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 578,
+      "ContentFinderConditionId": 196,
+      "ObjectKind": "EventObj",
+      "BaseId": 2007492,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Great Gubal Library (Hard): Over the Horizon Redux."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 578,
+      "ContentFinderConditionId": 196,
+      "ObjectKind": "EventObj",
+      "BaseId": 2007493,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Great Gubal Library (Hard): On the Culinary Applications of Coblyns."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 578,
+      "ContentFinderConditionId": 196,
+      "ObjectKind": "EventObj",
+      "BaseId": 2007494,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Great Gubal Library (Hard): Proceedings of the Council of Magi."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 578,
+      "ContentFinderConditionId": 196,
+      "ObjectKind": "EventObj",
+      "BaseId": 2007495,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Great Gubal Library (Hard): The Boy and the Dragon Gay: A Literary Analysis."
+    }
+  ]
+}

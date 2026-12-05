@@ -1,0 +1,69 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for The Tam-Tara Deepcroft (Hard).",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 373,
+      "ContentFinderConditionId": 24,
+      "ObjectKind": "EventObj",
+      "BaseId": 2004297,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Tam-Tara Deepcroft (Hard): torn folio."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 373,
+      "ContentFinderConditionId": 24,
+      "ObjectKind": "EventObj",
+      "BaseId": 2004298,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Tam-Tara Deepcroft (Hard): torn folio."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 373,
+      "ContentFinderConditionId": 24,
+      "ObjectKind": "EventObj",
+      "BaseId": 2004299,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Tam-Tara Deepcroft (Hard): torn folio."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 373,
+      "ContentFinderConditionId": 24,
+      "ObjectKind": "EventObj",
+      "BaseId": 2004300,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Tam-Tara Deepcroft (Hard): torn folio."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 373,
+      "ContentFinderConditionId": 24,
+      "ObjectKind": "EventObj",
+      "BaseId": 2004301,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Tam-Tara Deepcroft (Hard): torn folio."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 373,
+      "ContentFinderConditionId": 24,
+      "ObjectKind": "EventObj",
+      "BaseId": 2004302,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Tam-Tara Deepcroft (Hard): torn folio."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 373,
+      "ContentFinderConditionId": 24,
+      "ObjectKind": "EventObj",
+      "BaseId": 2004303,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Tam-Tara Deepcroft (Hard): torn folio."
+    }
+  ]
+}

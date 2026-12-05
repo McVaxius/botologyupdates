@@ -1,0 +1,42 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for Yuweyawata Field Station.",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1242,
+      "ContentFinderConditionId": 1008,
+      "ObjectKind": "EventObj",
+      "BaseId": 2014396,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Yuweyawata Field Station: research note."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1242,
+      "ContentFinderConditionId": 1008,
+      "ObjectKind": "EventObj",
+      "BaseId": 2014397,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Yuweyawata Field Station: research note."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1242,
+      "ContentFinderConditionId": 1008,
+      "ObjectKind": "EventObj",
+      "BaseId": 2014398,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Yuweyawata Field Station: research note."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1242,
+      "ContentFinderConditionId": 1008,
+      "ObjectKind": "EventObj",
+      "BaseId": 2014399,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Yuweyawata Field Station: research note."
+    }
+  ]
+}

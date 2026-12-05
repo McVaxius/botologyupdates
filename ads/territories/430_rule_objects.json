@@ -1,0 +1,69 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for The Fractal Continuum.",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 430,
+      "ContentFinderConditionId": 35,
+      "ObjectKind": "EventObj",
+      "BaseId": 2005252,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Fractal Continuum: guide panel."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 430,
+      "ContentFinderConditionId": 35,
+      "ObjectKind": "EventObj",
+      "BaseId": 2005253,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Fractal Continuum: guide panel."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 430,
+      "ContentFinderConditionId": 35,
+      "ObjectKind": "EventObj",
+      "BaseId": 2005254,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Fractal Continuum: guide panel."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 430,
+      "ContentFinderConditionId": 35,
+      "ObjectKind": "EventObj",
+      "BaseId": 2005255,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Fractal Continuum: information panel."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 430,
+      "ContentFinderConditionId": 35,
+      "ObjectKind": "EventObj",
+      "BaseId": 2005256,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Fractal Continuum: information panel."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 430,
+      "ContentFinderConditionId": 35,
+      "ObjectKind": "EventObj",
+      "BaseId": 2005674,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Fractal Continuum: information panel."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 430,
+      "ContentFinderConditionId": 35,
+      "ObjectKind": "EventObj",
+      "BaseId": 2005675,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Fractal Continuum: information panel."
+    }
+  ]
+}

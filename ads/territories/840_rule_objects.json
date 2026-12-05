@@ -1,0 +1,33 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for The Twinning.",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 840,
+      "ContentFinderConditionId": 655,
+      "ObjectKind": "EventObj",
+      "BaseId": 2010337,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Twinning: Ironworks datalog 2.5."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 840,
+      "ContentFinderConditionId": 655,
+      "ObjectKind": "EventObj",
+      "BaseId": 2010338,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Twinning: Ironworks datalog 3.5."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 840,
+      "ContentFinderConditionId": 655,
+      "ObjectKind": "EventObj",
+      "BaseId": 2010339,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Twinning: Ironworks datalog 4.5."
+    }
+  ]
+}

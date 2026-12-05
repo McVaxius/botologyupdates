@@ -1,0 +1,33 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for Jeuno: The First Walk.",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1248,
+      "ContentFinderConditionId": 1015,
+      "ObjectKind": "EventObj",
+      "BaseId": 2014550,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Jeuno: The First Walk: leather-bound memo."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1248,
+      "ContentFinderConditionId": 1015,
+      "ObjectKind": "EventObj",
+      "BaseId": 2014551,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Jeuno: The First Walk: leather-bound memo."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1248,
+      "ContentFinderConditionId": 1015,
+      "ObjectKind": "EventObj",
+      "BaseId": 2014552,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Jeuno: The First Walk: leather-bound memo."
+    }
+  ]
+}

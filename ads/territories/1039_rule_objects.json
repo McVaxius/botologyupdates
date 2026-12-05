@@ -76,6 +76,33 @@
                       "WaitAtDestinationSeconds":  0,
                       "WaitAfterInteractSeconds":  0,
                       "Notes":  ""
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1039,
+                      "ContentFinderConditionId": 1,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2012978,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Thousand Maws of Toto-Rak: water-stained note."
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1039,
+                      "ContentFinderConditionId": 1,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2012979,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Thousand Maws of Toto-Rak: water-stained note."
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1039,
+                      "ContentFinderConditionId": 1,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2012980,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Thousand Maws of Toto-Rak: water-stained note."
                   }
               ]
 }

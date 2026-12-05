@@ -1,0 +1,42 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for Tender Valley.",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1203,
+      "ContentFinderConditionId": 834,
+      "ObjectKind": "EventObj",
+      "BaseId": 2014156,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Tender Valley: Zeycihan's expedition log."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1203,
+      "ContentFinderConditionId": 834,
+      "ObjectKind": "EventObj",
+      "BaseId": 2014157,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Tender Valley: Zeycihan's expedition log."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1203,
+      "ContentFinderConditionId": 834,
+      "ObjectKind": "EventObj",
+      "BaseId": 2014158,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Tender Valley: Zeycihan's expedition log."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1203,
+      "ContentFinderConditionId": 834,
+      "ObjectKind": "EventObj",
+      "BaseId": 2014159,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Tender Valley: Zeycihan's expedition log."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for The Fractal Continuum (Hard).",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 743,
+      "ContentFinderConditionId": 285,
+      "ObjectKind": "EventObj",
+      "BaseId": 2009412,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Fractal Continuum (Hard): torn navigator's log page."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 743,
+      "ContentFinderConditionId": 285,
+      "ObjectKind": "EventObj",
+      "BaseId": 2009413,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Fractal Continuum (Hard): torn navigator's log page."
+    }
+  ]
+}

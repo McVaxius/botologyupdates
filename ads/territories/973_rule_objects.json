@@ -1,0 +1,60 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for The Dead Ends.",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 973,
+      "ContentFinderConditionId": 792,
+      "ObjectKind": "EventObj",
+      "BaseId": 2012554,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Dead Ends: long-forgotten seashell."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 973,
+      "ContentFinderConditionId": 792,
+      "ObjectKind": "EventObj",
+      "BaseId": 2012555,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Dead Ends: long-forgotten seashell."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 973,
+      "ContentFinderConditionId": 792,
+      "ObjectKind": "EventObj",
+      "BaseId": 2012556,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Dead Ends: long-forgotten correspondence."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 973,
+      "ContentFinderConditionId": 792,
+      "ObjectKind": "EventObj",
+      "BaseId": 2012557,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Dead Ends: long-forgotten correspondence."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 973,
+      "ContentFinderConditionId": 792,
+      "ObjectKind": "EventObj",
+      "BaseId": 2012558,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Dead Ends: long-forgotten essence."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 973,
+      "ContentFinderConditionId": 792,
+      "ObjectKind": "EventObj",
+      "BaseId": 2012559,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in The Dead Ends: long-forgotten essence."
+    }
+  ]
+}

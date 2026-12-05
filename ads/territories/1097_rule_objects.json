@@ -1,0 +1,42 @@
+{
+  "SchemaVersion": 1,
+  "Description": "ADS object rules for Lapis Manalis.",
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1097,
+      "ContentFinderConditionId": 896,
+      "ObjectKind": "EventObj",
+      "BaseId": 2013220,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Lapis Manalis: dated records."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1097,
+      "ContentFinderConditionId": 896,
+      "ObjectKind": "EventObj",
+      "BaseId": 2013221,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Lapis Manalis: faded records."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1097,
+      "ContentFinderConditionId": 896,
+      "ObjectKind": "EventObj",
+      "BaseId": 2013222,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Lapis Manalis: trainee warning notice."
+    },
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 1097,
+      "ContentFinderConditionId": 896,
+      "ObjectKind": "EventObj",
+      "BaseId": 2013295,
+      "Classification": "Ignored",
+      "Notes": "Optional lore in Lapis Manalis: dollmaster's memorandum."
+    }
+  ]
+}

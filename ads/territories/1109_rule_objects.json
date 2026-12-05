@@ -26,6 +26,60 @@
                       "WaitAtDestinationSeconds":  0,
                       "WaitAfterInteractSeconds":  0,
                       "Notes":  ""
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1109,
+                      "ContentFinderConditionId": 31,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2005891,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Great Gubal Library: On Garlean Hierarchy Volume 1."
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1109,
+                      "ContentFinderConditionId": 31,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2005892,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Great Gubal Library: On Garlean Hierarchy Volume 2."
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1109,
+                      "ContentFinderConditionId": 31,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2005893,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Great Gubal Library: Essences & Permutations."
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1109,
+                      "ContentFinderConditionId": 31,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2005894,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Great Gubal Library: Over the Horizon."
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1109,
+                      "ContentFinderConditionId": 31,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2005895,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Great Gubal Library: leather-bound diary."
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1109,
+                      "ContentFinderConditionId": 31,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2005896,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Great Gubal Library: leather-bound diary."
                   }
               ]
 }

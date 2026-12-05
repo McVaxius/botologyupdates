@@ -151,6 +151,51 @@
                       "WaitAtDestinationSeconds":  0,
                       "WaitAfterInteractSeconds":  0,
                       "Notes":  "Seeded from Object Explorer at -69.6,32.0,-291.5 on layer Dusk Vigil. Classification override: Required."
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1366,
+                      "ContentFinderConditionId": 36,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2005180,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Dusk Vigil: torn journal page."
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1366,
+                      "ContentFinderConditionId": 36,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2005181,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Dusk Vigil: torn journal page."
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1366,
+                      "ContentFinderConditionId": 36,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2005182,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Dusk Vigil: torn journal page."
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1366,
+                      "ContentFinderConditionId": 36,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2005183,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Dusk Vigil: torn journal page."
+                  },
+                  {
+                      "Enabled": true,
+                      "TerritoryTypeId": 1366,
+                      "ContentFinderConditionId": 36,
+                      "ObjectKind": "EventObj",
+                      "BaseId": 2005184,
+                      "Classification": "Ignored",
+                      "Notes": "Optional lore in The Dusk Vigil: torn journal page."
                   }
               ]
 }
