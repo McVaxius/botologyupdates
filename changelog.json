@@ -2,6 +2,22 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-12-ads-the-beast-within",
+      "PublishedUtc": "2026-12-12T23:30:13Z",
+      "Title": "ADS duty rules for The Beast Within",
+      "AffectedPluginIds": [
+        "ai_duty_solver"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Removed the Tonberry Hyper Focus rule in The Beast Within so BossMod can guide the chase and heal the Tonberry Wanderer."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-11-15-catalog-refresh",
       "PublishedUtc": "2026-11-15T19:10:07Z",
       "Title": "Catalog metadata and source links",
