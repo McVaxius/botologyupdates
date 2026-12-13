@@ -1,5 +1,18 @@
 {
   "SchemaVersion": 1,
   "Description": "Effective ADS object rules for preset Presetdfasdfasdf; missing contexts inherit DEFAULT.",
-  "Rules": []
+  "Rules": [
+    {
+      "Enabled": true,
+      "TerritoryTypeId": 330,
+      "ContentFinderConditionId": 379,
+      "DutyEnglishName": "History Repeating",
+      "ObjectKind": "BattleNpc",
+      "ObjectName": "Charmed",
+      "NameMatchMode": "Contains",
+      "Classification": "BossFight",
+      "Priority": 1000,
+      "Notes": "Approach the live thralls, including the Captain, while the selected combat rotation stays active."
+    }
+  ]
 }
