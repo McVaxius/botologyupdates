@@ -37,7 +37,7 @@
                       "BaseId":  0,
                       "ObjectName":  "Magitek Field Generator",
                       "NameMatchMode":  "Exact",
-                      "Classification":  "HyperFixatedAttackTarget",
+                      "Classification":  "BossFight",
                       "DestinationType":  "",
                       "Layer":  "Mor Dhona",
                       "MapCoordinates":  "",
@@ -50,7 +50,7 @@
                       "MaxDistance":  null,
                       "WaitAtDestinationSeconds":  0,
                       "WaitAfterInteractSeconds":  0,
-                      "Notes":  "Seeded from Object Explorer at -425.2,-4.0,-244.7 on layer Mor Dhona. Observed BaseId 2179. Object XYZ pin disabled. Classification override: HyperFixatedAttackTarget."
+                      "Notes":  "Seeded from Object Explorer at -425.2,-4.0,-244.7 on layer Mor Dhona. Observed BaseId 2179. Object XYZ pin disabled. Classification override: BossFight."
                   },
                   {
                       "Enabled":  true,
