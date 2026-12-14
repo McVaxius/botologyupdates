@@ -2,6 +2,32 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-14-traditional-chinese-text-patch",
+      "PublishedUtc": "2026-12-14T11:54:18Z",
+      "Title": "Traditional Chinese text patch compatibility",
+      "AffectedPluginIds": [
+        "ai_duty_solver",
+        "choke_abo",
+        "dad",
+        "frenrider",
+        "lootgoblin",
+        "vermaxion"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "ADS 2.1.0.8 recognizes the localized sealed-area confirmation in treasure duties.",
+            "ChokeAbo 2.0.0.30 reads the localized registration, retirement, covering and adoption menus.",
+            "DAD 2.1.0.36 recognizes the expected localized party invitation, leave and disband prompts.",
+            "FrenRider 4.1.0.43 recognizes localized party invitations, raises, teleport offers, death returns and the sealed-area confirmation.",
+            "Loot Goblin 1.1.1.26 finds the localized retainer item inventory menu when retrieving maps.",
+            "VERMAXION 3.0.0.35 reads the localized Sagolii Road selection and racing tutorial prompts."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-12-ads-the-beast-within",
       "PublishedUtc": "2026-12-12T23:30:13Z",
       "Title": "ADS duty rules for The Beast Within",
