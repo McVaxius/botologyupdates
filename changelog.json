@@ -2,6 +2,24 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-15-scheduled-npc-repair",
+      "PublishedUtc": "2026-12-15T10:54:20Z",
+      "Title": "Scheduled NPC repair recovery",
+      "AffectedPluginIds": [
+        "ai_duty_solver",
+        "dad"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "ADS 2.1.0.9 clears verified mender dialogs and tries an unlocked field mender after three unsuccessful attempts.",
+            "DAD 2.1.0.37 asks ADS to retry once when a repair attempt ends in failure and equipped gear still needs repair."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-14-traditional-chinese-text-patch",
       "PublishedUtc": "2026-12-14T11:54:18Z",
       "Title": "Traditional Chinese text patch compatibility",
