@@ -2,6 +2,40 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+        "Id":  "2026-12-17-first-run-guides-and-duty-fixes",
+        "PublishedUtc":  "2026-12-17T15:49:31Z",
+        "Title":  "First-run guides, duty exit and healer tuning",
+        "AffectedPluginIds":  [
+                                  "frenrider",
+                                  "lootgoblin",
+                                  "mogtome",
+                                  "ai_duty_solver"
+                              ],
+        "Sections":  [
+                         {
+                             "Heading":  "Added",
+                             "Items":  [
+                                           "Open Guide in Loot Goblin for map openers and FrenRider followers, including how to split an eight-player group across mounts.",
+                                           "Open Guide in FrenRider for follow, teleport, own-mount and pillion setup.",
+                                           "Open Guide in MOGTOME for duty farming, Blunderville and Keybound Brawler."
+                                       ]
+                         },
+                         {
+                             "Heading":  "Fixed",
+                             "Items":  [
+                                           "FrenRider retries timed duty exits after cutscenes or failed attempts and waits for outstanding loot when incapacitated.",
+                                           "With the preset’s Hold automatic pulls until ADS takes over option enabled, ADS lets a live higher-priority boss interrupt a lower-priority interaction retry after an in-duty teleport."
+                                       ]
+                         },
+                         {
+                             "Heading":  "Updated",
+                             "Items":  [
+                                           "God Mod Companion tunes White Mage, Scholar, Astrologian and Sage with RotationSolver Reborn’s healing thresholds and adds controls for those thresholds in the native preset editor."
+                                       ]
+                         }
+                     ]
+    },
+    {
       "Id": "2026-12-15-scheduled-npc-repair",
       "PublishedUtc": "2026-12-15T10:54:20Z",
       "Title": "Scheduled NPC repair recovery",
