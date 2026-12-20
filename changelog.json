@@ -2,6 +2,34 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-20-window-layouts-and-duty-updates",
+      "PublishedUtc": "2026-12-20T07:48:23Z",
+      "Title": "Native window layouts, emote search, and duty updates",
+      "AffectedPluginIds": ["dhog_potato_system", "hellofellowhumans", "frenrider", "dad", "deep_ducking"],
+      "Sections": [
+        {
+          "Heading": "Added",
+          "Items": [
+            "DPS 4.0.0.4 adds two default-on options in Window XY. Save and restore detached native windows, including chat, and include them in Move All Plugin Windows to (1, 1)."
+          ]
+        },
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Hello Fellow Human 2.0.0.25 shows alternate slash commands in the emote pickers. Search for /pet to find the same emote as /stroke.",
+            "FrenRider 4.1.0.46 recognizes the Abandon duty? prompt during its managed exit after a duty clear."
+          ]
+        },
+        {
+          "Heading": "Updated",
+          "Items": [
+            "DAD 2.1.0.38 starts Daily Roulette schedules faster when saved reward receipts confirm that consecutive presets are complete for the current reset.",
+            "The public Deep Ducking host is now on 2.1.0.5 alongside the BossMod Reborn compatibility update."
+          ]
+        }
+      ]
+    },
+    {
         "Id":  "2026-12-17-first-run-guides-and-duty-fixes",
         "PublishedUtc":  "2026-12-17T15:49:31Z",
         "Title":  "First-run guides, duty exit and healer tuning",
