@@ -2,6 +2,21 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-20-scholar-and-schedule-restarts",
+      "PublishedUtc": "2026-12-20T15:36:36Z",
+      "Title": "Scholar damage and schedule restarts",
+      "AffectedPluginIds": ["dad"],
+      "Sections": [
+        {
+          "Heading": "Updated",
+          "Items": [
+            "DAD 2.1.0.39 exposes Restart Schedule on Partial Failure in Schedules. Enable it per schedule to retry eligible failures after safe cleanup. The default limit is three restarts.",
+            "God Mod Companion 3.4.0.1 follows RotationSolver Reborn's automatic Dhog Scholar damage priorities. At level 80, it refreshes worthwhile Biolysis, uses Art of War for two or more nearby enemies, and casts Broil III against one target when able. Ruin II covers movement."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-20-window-layouts-and-duty-updates",
       "PublishedUtc": "2026-12-20T07:48:23Z",
       "Title": "Native window layouts, emote search, and duty updates",
