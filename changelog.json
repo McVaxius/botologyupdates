@@ -2,6 +2,26 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-22-ads-force-march-arrival-waits",
+      "PublishedUtc": "2026-12-22T18:34:14Z",
+      "Title": "ADS 2.2.0.1 - Praetorium mounted approach",
+      "AffectedPluginIds": ["ai_duty_solver"],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "The Praetorium NPC route moves the Magitek Armor to its crescent waypoints and pauses for seven seconds at each arrival so mounted combat can clear nearby enemies."
+          ]
+        },
+        {
+          "Heading": "Added",
+          "Items": [
+            "XYZForceMarch now supports an optional arrival wait. Set Wait-before to the number of seconds to hold before advancing."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-22-gmc-slidecasting-timing",
       "PublishedUtc": "2026-12-22T05:35:50Z",
       "Title": "God Mod Companion 3.5.0.2 - Slidecasting timing",
