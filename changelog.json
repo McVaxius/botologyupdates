@@ -2,6 +2,26 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-21-ads-praetorium-npc-route",
+      "PublishedUtc": "2026-12-22T02:40:25Z",
+      "Title": "ADS 2.2.0.0 - Praetorium NPC route and checkpoint recovery",
+      "AffectedPluginIds": ["ai_duty_solver"],
+      "Sections": [
+        {
+          "Heading": "Added",
+          "Items": [
+            "ADS 2.2.0.0 bundles a Praetorium route for Duty Support and Trust. Select DEFAULT to fight the opening packs and clear the lower hallway and crescent in Magitek Armor. Use /ads rules update for later route changes."
+          ]
+        },
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "After returning from death in a dungeon, ADS prioritizes a visible checkpoint shortcut before resuming the route."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-21-deep-dungeon-chasing-and-rotation",
       "PublishedUtc": "2026-12-22T00:23:37Z",
       "Title": "Deep dungeon chasing and combat rotations",
