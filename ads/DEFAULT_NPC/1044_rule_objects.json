@@ -418,14 +418,14 @@
       "MapCoordinates": "",
       "WorldCoordinates": "",
       "ObjectMapCoordinates": "",
-      "ObjectWorldCoordinates": "225,67.5,70.3",
-      "ObjectMatchRadius": 64,
+      "ObjectWorldCoordinates": "165,67,51",
+      "ObjectMatchRadius": 115,
       "Priority": 1000,
       "PriorityVerticalRadius": 0,
       "MaxDistance": null,
       "WaitAtDestinationSeconds": 0,
       "WaitAfterInteractSeconds": 0,
-      "Notes": "Include the Main Level crescent Reapers in mounted combat."
+      "Notes": "Include Reapers along the lower mounted hallway and crescent."
     },
     {
       "Enabled": true,
