@@ -2,6 +2,27 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-21-dps-shortcuts-and-gmc-training-dummies",
+      "PublishedUtc": "2026-12-22T04:19:05Z",
+      "Title": "DPS 4.0.0.5 hotkeys and GMC 3.5.0.1 training dummies",
+      "AffectedPluginIds": ["dhog_potato_system"],
+      "Sections": [
+        {
+          "Heading": "Added",
+          "Items": [
+            "DPS suggests nine shortcuts in Hotkeys, including Ctrl+Shift+X for All Off. New profiles start unchecked. Existing profiles keep every checkbox and assigned shortcut. Empty slots get suggestions once, skipping shortcuts already used in DPS.",
+            "God Mod Companion now skips training dummies for automatic targeting and attacks, even when you select one manually. Turn off Ignore training dummies to practice your rotation."
+          ]
+        },
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "God Mod Companion can load the interface in all 15 supported languages again."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-21-ads-praetorium-npc-route",
       "PublishedUtc": "2026-12-22T02:40:25Z",
       "Title": "ADS 2.2.0.0 - Praetorium NPC route and checkpoint recovery",
