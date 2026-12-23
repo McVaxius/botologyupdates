@@ -2,6 +2,25 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-22-fc-actions-and-beastmaster",
+      "PublishedUtc": "2026-12-23T01:24:07Z",
+      "Title": "Free Company buff refills and Beastmaster preparation",
+      "AffectedPluginIds": [
+        "ai_duty_solver",
+        "vermaxion"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "ADS 2.2.0.2 now takes the Aftcastle route to reach the Maelstrom quartermaster from Limsa Lominsa’s Lower Decks. ADS chooses the quartermaster for your Free Company’s Grand Company affiliation.",
+            "VERMAXION 3.0.0.37 buys only as many Seal Sweetener II actions as your Free Company has room for. Other stocked actions count toward the limit.",
+            "God Mod Companion 3.5.0.3 reads the active Beastmaster preset or encounter plan on current BossMod Reborn when preparing familiars outside the Crucible. It respects the Use actions setting."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-22-ads-force-march-arrival-waits",
       "PublishedUtc": "2026-12-22T18:34:14Z",
       "Title": "ADS 2.2.0.1 - Praetorium mounted approach",
