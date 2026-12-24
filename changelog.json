@@ -2,6 +2,39 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-24-guides-daily-roulette-and-item-hand-ins",
+      "PublishedUtc": "2026-12-24T16:00:38Z",
+      "Title": "Guide windows, Daily Roulette skips, and item hand-ins",
+      "AffectedPluginIds": [
+        "frenrider",
+        "lootgoblin",
+        "mogtome",
+        "dad",
+        "vermaxion"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Fren Rider 4.1.0.47, Loot Goblin 1.1.1.28, and MOGTOME 4.3.0.6 open guides in their own windows. The game stays undimmed and the main plugin controls stay usable.",
+            "DAD 2.1.0.40 can skip a completed Daily Roulette preset before loading characters on timed and manually started schedules. The skip requires current-reset receipts for every checked character."
+          ]
+        },
+        {
+          "Heading": "Updated",
+          "Items": [
+            "MOGTOME 4.3.0.6 raises the Keybound Brawler typing-speed limit to 9,999 WPM for both stage settings. Existing values and defaults stay the same."
+          ]
+        },
+        {
+          "Heading": "Added",
+          "Items": [
+            "VERMAXION 3.0.0.38 fills and submits eligible item Requests during a run, including Silver Chocobo Feather exchanges. Auto-fill and hand in requests is on by default."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-22-fc-actions-and-beastmaster",
       "PublishedUtc": "2026-12-23T01:24:07Z",
       "Title": "Free Company buff refills and Beastmaster preparation",
