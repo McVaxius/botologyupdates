@@ -2,6 +2,25 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-24-native-radar-limit-break-and-takeover-recovery",
+      "PublishedUtc": "2026-12-24T16:51:22Z",
+      "Title": "Single radar, automatic Limit Break, and takeover recovery",
+      "AffectedPluginIds": [
+        "frenrider",
+        "dad"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "God Mod Companion 3.5.0.5 shows duty warnings in the host plugin's built-in radar. Boss and trash warnings can appear together, and the host radar setting controls their display.",
+            "Fren Rider 4.1.0.48 checks your saved Limit Break policy during ADS-controlled duties while Fren Rider owns combat.",
+            "DAD 2.1.0.41 gives a Ready takeover up to ten minutes to recover from a Coordinator disconnect when AutoRetainer restoration is pending. The matching session resumes recovery as soon as it reconnects and passes verification."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-24-guides-daily-roulette-and-item-hand-ins",
       "PublishedUtc": "2026-12-24T16:00:38Z",
       "Title": "Guide windows, Daily Roulette skips, and item hand-ins",
