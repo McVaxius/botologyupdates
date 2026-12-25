@@ -2,6 +2,23 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-25-deep-ducking-2-2-0-3",
+      "PublishedUtc": "2026-12-25T07:28:25Z",
+      "Title": "Deep Ducking Start and Pilgrim's Traverse entry",
+      "AffectedPluginIds": [
+        "deep_ducking"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Deep Ducking 2.2.0.3 advances Vanthau's solo entrance warning during its own entry request. Pilgrim's Traverse still requires manual movement between rooms.",
+            "Start shows when Repeat runs conflicts with the final-floor stop, and Mini shows the dungeon at your current location."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-25-deep-ducking-2-2-0-2",
       "PublishedUtc": "2026-12-25T06:50:36Z",
       "Title": "Deep Ducking 2.2.0.2",
