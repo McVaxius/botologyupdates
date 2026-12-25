@@ -2,6 +2,22 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-25-deep-ducking-2-2-0-2",
+      "PublishedUtc": "2026-12-25T06:50:36Z",
+      "Title": "Deep Ducking 2.2.0.2",
+      "AffectedPluginIds": [
+        "deep_ducking"
+      ],
+      "Sections": [
+        {
+          "Heading": "Updated",
+          "Items": [
+            "Deep Ducking 2.2.0.2 updates the release version and includes the BossMod Reborn startup fix from 2.2.0.1."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-25-bossmod-reborn-start-and-crewcible-movement",
       "PublishedUtc": "2026-12-25T06:23:31Z",
       "Title": "Deep Ducking Start and Crewcible movement fixes",
