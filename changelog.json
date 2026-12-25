@@ -2,6 +2,23 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-25-bossmod-reborn-start-and-crewcible-movement",
+      "PublishedUtc": "2026-12-25T06:23:31Z",
+      "Title": "Deep Ducking Start and Crewcible movement fixes",
+      "AffectedPluginIds": [
+        "deep_ducking"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Deep Ducking 2.2.0.1 recognizes the current BossMod Reborn settings responses so Start can proceed into the dungeon.",
+            "God Mod Companion 3.5.0.6 keeps automatic movement running when Crewcible switches from the opening preset to the encounter plan in BossMod Reborn."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-24-native-radar-limit-break-and-takeover-recovery",
       "PublishedUtc": "2026-12-24T16:51:22Z",
       "Title": "Single radar, automatic Limit Break, and takeover recovery",
