@@ -498,7 +498,7 @@
                       "Priority":  501,
                       "PriorityVerticalRadius":  0,
                       "MaxDistance":  100,
-                      "WaitAtDestinationSeconds":  0,
+                      "WaitAtDestinationSeconds":  2,
                       "WaitAfterInteractSeconds":  0,
                       "Notes":  "Seeded from Object Explorer at 18.9,-18.8,0.0 on layer Cellarage."
                   },
@@ -514,7 +514,7 @@
                       "NameMatchMode":  "Exact",
                       "Classification":  "MapXzDestination",
                       "DestinationType":  "",
-                      "Layer":  "",
+                      "Layer":  "48",
                       "MapCoordinates":  "11.2,11.2",
                       "WorldCoordinates":  "",
                       "ObjectMapCoordinates":  "",
