@@ -2,6 +2,22 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-26-god-mod-companion-3-5-0-7-testing",
+      "PublishedUtc": "2026-12-26T16:55:59Z",
+      "Title": "God Mod Companion 3.5.0.7 is available for testing",
+      "AffectedPluginIds": [],
+      "Sections": [
+        {
+          "Heading": "Testing",
+          "Items": [
+            "The GMC testing build uses the God Mod Companion Backend, based on BossMod Reborn 7.5.8.37. It imports existing settings, presets and plans on first run.",
+            "In Dalamud, enable plugin testing and choose Receive plugin testing versions for God Mod Companion. Disable official BossMod Reborn in every profile and wait for it to unload, then install and enable God Mod Companion Backend from the GMC feed.",
+            "Please test existing settings and presets, combat and movement during Crewcible, and whether updating disabled BossMod Reborn leaves the active backend alone. For tests with other plugins, use a build of the integration that recognizes the GMC backend."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-25-deep-ducking-2-2-0-3",
       "PublishedUtc": "2026-12-25T07:28:25Z",
       "Title": "Deep Ducking Start and Pilgrim's Traverse entry",
