@@ -2,6 +2,21 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-26-god-mod-companion-3-5-0-9-testing",
+      "PublishedUtc": "2026-12-26T19:20:10Z",
+      "Title": "God Mod Companion 3.5.0.9 testing adds WigglyQuest discovery",
+      "AffectedPluginIds": [],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "WigglyQuest can find the Boss Mod Reborn backend supplied by GMC. Enable testing for God Mod Companion in Dalamud, update to 3.5.0.9, and select Boss Mod Reborn in WigglyQuest.",
+            "GMC exposes Boss Mod Reborn while its bundled backend is active. Its status shows the active backend and reports startup and attachment errors. https://github.com/McVaxius/BMRVariantLoader-Public/releases/tag/testing-v3.5.0.9"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-26-god-mod-companion-3-5-0-8-testing",
       "PublishedUtc": "2026-12-26T18:35:03Z",
       "Title": "God Mod Companion 3.5.0.8 is available for testing",
