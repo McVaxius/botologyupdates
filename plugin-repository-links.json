@@ -2743,8 +2743,8 @@
         "Passport Checker Reborn"
       ],
       "Notes": "No notes configured.",
-      "RepoUrl": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn",
-      "RepoJsonUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
+      "RepoUrl": null,
+      "RepoJsonUrl": null,
       "RepoJsonUrls": [],
       "Description": "Shows the FFLogs data of the players inside a PF listing.",
       "Green": [],
@@ -3187,8 +3187,8 @@
         "EasyZoom Reborn"
       ],
       "Notes": "Camera utility. No conflicts identified from the audited feeds.",
-      "RepoUrl": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn",
-      "RepoJsonUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
+      "RepoUrl": null,
+      "RepoJsonUrl": null,
       "RepoJsonUrls": [],
       "Description": "Easy zoom distance unlock and field-of-view control.",
       "Green": [],
@@ -3375,8 +3375,8 @@
         "No Silly Reborn"
       ],
       "Notes": "Do not use this if you have RSR installed you fucking retard",
-      "RepoUrl": "https://github.com/FFXIV-CombatReborn/NoSillyReborn",
-      "RepoJsonUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
+      "RepoUrl": null,
+      "RepoJsonUrl": null,
       "RepoJsonUrls": [],
       "Description": "Prevents misinputs during manual play.",
       "Green": [],
@@ -4328,11 +4328,11 @@
       "MatchTokens": [
         "BossModReborn"
       ],
-      "Notes": "Ensure you are only using one rotation plugin at the same time. Pick one BossMod only.",
-      "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
+      "Notes": "Install God Mod Companion for its bundled Boss Mod Reborn backend. Use one combat provider at a time.",
+      "RepoUrl": "https://aethertek.io/x.json",
       "RepoJsonUrl": null,
       "RepoJsonUrls": [
-        "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json"
+        "https://aethertek.io/x.json"
       ],
       "Description": "A bunch of utilities to simplify boss mechanics",
       "Green": [],
@@ -4398,13 +4398,9 @@
         "RotationSolver"
       ],
       "Notes": "Ensure you are only using one rotation plugin at the same time.",
-      "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
+      "RepoUrl": null,
       "RepoJsonUrl": null,
-      "RepoJsonUrls": [
-        "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
-        "https://raw.githubusercontent.com/FFXIV-CombatReborn/RotationSolverReborn/refs/heads/main/pluginmasterCN.json",
-        "https://raw.githubusercontent.com/FFXIV-CombatReborn/RotationSolverReborn/refs/heads/main/pluginmasterKR.json"
-      ],
+      "RepoJsonUrls": [],
       "Description": "Analyses combat information every frame and finds the best action.\n\nThis means almost all the information available in one frame in combat, including the status of all players in the party, the status of any hostile targets, skill cooldowns, the MP and HP of characters, the location of characters, casting status of the hostile target, combo, combat duration, player level, etc.\nThen, it will highlight the best action on the hot bar, or help you to click on it.\nIt is designed for `general combat`, not for savage or ultimate. Use it carefully.",
       "Green": [],
       "Yellow": [
@@ -4727,8 +4723,8 @@
         "ActionTimeline Reborn"
       ],
       "Notes": "Combat history/timeline utility. No conflicts identified from the audited feeds.",
-      "RepoUrl": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn",
-      "RepoJsonUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
+      "RepoUrl": null,
+      "RepoJsonUrl": null,
       "RepoJsonUrls": [],
       "Description": "Configurable timeline display of all the actions you use.",
       "Green": [],
