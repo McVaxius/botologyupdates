@@ -28,7 +28,7 @@
             "Enable plugin testing in Dalamud and choose Receive plugin testing versions for God Mod Companion. GMC includes the pinned combat backend in a single install.",
             "GMC disables a loaded BossMod Reborn or the previous God Mod Companion Backend and carries over settings, presets, and plans. Updates to disabled BossMod Reborn leave the GMC backend on its pinned version.",
             "God Mod takes priority when enabled. Switching providers during a session requires a God Mod build with GMC handoff support.",
-            "DAD users can test with DAD 2.1.0.42 from the direct DAD repository. Enable testing for DAD in Dalamud as well. https://raw.githubusercontent.com/McVaxius/dad/refs/heads/main/repo.json",
+            "The DAD 2.1.0.42 test build was withdrawn. DAD 2.1.0.41 uses the Boss Mod Reborn backend supplied by GMC.",
             "Please test a fresh GMC install, migration of existing settings and presets, and combat and movement in Crewcible. https://github.com/McVaxius/BMRVariantLoader-Public/releases/tag/testing-v3.5.0.8"
           ]
         }
