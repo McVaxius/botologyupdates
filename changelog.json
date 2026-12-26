@@ -2,6 +2,21 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-26-god-mod-companion-3-5-0-10-testing",
+      "PublishedUtc": "2026-12-26T20:01:38Z",
+      "Title": "God Mod Companion 3.5.0.10 testing fixes MOGTOME combat discovery",
+      "AffectedPluginIds": [],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "MOGTOME 4.3.0.6 recognizes the Boss Mod Reborn runtime supplied by GMC when checking combat readiness. Update God Mod Companion through Dalamud testing. https://github.com/McVaxius/BMRVariantLoader-Public/releases/tag/testing-v3.5.0.10",
+            "Use DAD 2.1.0.41 with the GMC testing build. The earlier DAD testing release was withdrawn. WigglyQuest continues to use its Boss Mod Reborn option."
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-26-god-mod-companion-3-5-0-9-testing",
       "PublishedUtc": "2026-12-26T19:20:10Z",
       "Title": "God Mod Companion 3.5.0.9 testing adds WigglyQuest discovery",
