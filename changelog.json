@@ -12,6 +12,7 @@
           "Items": [
             "The GMC testing build uses the God Mod Companion Backend, based on BossMod Reborn 7.5.8.37. It imports existing settings, presets and plans on first run.",
             "In Dalamud, enable plugin testing and choose Receive plugin testing versions for God Mod Companion. Disable official BossMod Reborn in every profile and wait for it to unload, then install and enable God Mod Companion Backend from the GMC feed.",
+            "If you use the combined Aethertek repository, add the direct GMC repository in Dalamud to install the backend: https://raw.githubusercontent.com/McVaxius/BMRVariantLoader-Public/main/repo.json",
             "Please test existing settings and presets, combat and movement during Crewcible, and whether updating disabled BossMod Reborn leaves the active backend alone. For tests with other plugins, use a build of the integration that recognizes the GMC backend."
           ]
         }
