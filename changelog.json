@@ -2,7 +2,25 @@
   "SchemaVersion": 1,
   "Releases": [
     {
-      "Id": "2026-12-26-god-mod-companion-3-5-0-10-testing",
+        "Id":  "2026-12-26-god-mod-companion-4-0-0-0",
+        "PublishedUtc":  "2026-12-26T21:36:12Z",
+        "Title":  "God Mod Companion 4.0.0.0 is out",
+        "AffectedPluginIds":  [
+
+                              ],
+        "Sections":  [
+                         {
+                             "Heading":  "Updated",
+                             "Items":  [
+                                           "Install or update God Mod Companion from the Aethertek repository. GMC includes a known-good copy of Boss Mod Reborn and starts it automatically. https://github.com/McVaxius/BMRVariantLoader-Public/releases/tag/v4.0.0.0",
+                                           "We had to do something a little silly. GMC introduces its bundled backend as Boss Mod Reborn so existing plugins can find it. Select Boss Mod Reborn in WigglyQuest. God Mod is coming soon, and we will retire the BMR skinwalker when God Mod is out and the integrations are ready.",
+                                           "Botology, MOGTOME, DAD, Deep Ducking, Fren Rider, HealBot, VERMAXION and ADS now direct users to God Mod Companion for the bundled backend. Get the updates through the Aethertek repository. https://aethertek.io/x.json"
+                                       ]
+                         }
+                     ]
+    },
+    {
+"Id": "2026-12-26-god-mod-companion-3-5-0-10-testing",
       "PublishedUtc": "2026-12-26T20:01:38Z",
       "Title": "God Mod Companion 3.5.0.10 testing fixes MOGTOME combat discovery",
       "AffectedPluginIds": [],
