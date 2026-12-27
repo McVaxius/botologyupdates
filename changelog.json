@@ -2,6 +2,22 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-27-dduck-2-3-2-0",
+      "PublishedUtc": "2026-12-27T22:47:41Z",
+      "Title": "Deep Ducking 2.3.2.0 fixes combat sight and Traverse forms",
+      "AffectedPluginIds": [],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Keep combat rotation active against engaged enemies when the game's action check confirms sight or a close-range pull check reports out of range through a clear lane.",
+            "Give Rocky Roll and Big Burst their own checked approach in Pilgrim's Traverse monster forms.",
+            "These fixes require Deep Ducking Access 2.3.2.0. https://github.com/McVaxius/dduck-public/releases/tag/v2.3.2.0"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-27-dduck-2-3-1-0",
       "PublishedUtc": "2026-12-27T18:25:08Z",
       "Title": "Deep Ducking 2.3.1.0 adds combat diagnostics",
