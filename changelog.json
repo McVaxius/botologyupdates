@@ -2,6 +2,22 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-26-god-mod-companion-4-1-0-1",
+      "PublishedUtc": "2026-12-27T01:34:50Z",
+      "Title": "God Mod Companion 4.1.0.1 adds unified AI controls",
+      "AffectedPluginIds": [],
+      "Sections": [
+        {
+          "Heading": "Added",
+          "Items": [
+            "Use /bmrai ui to start or stop automovement, pause movement, toggle actions and choose a preset in one window.",
+            "Choose who to follow, change movement and targeting options, and manage the active encounter's cooldown plan.",
+            "Update God Mod Companion through Dalamud stable. https://github.com/McVaxius/BMRVariantLoader-Public/releases/tag/v4.1.0.1"
+          ]
+        }
+      ]
+    },
+    {
         "Id":  "2026-12-26-god-mod-companion-4-0-0-0",
         "PublishedUtc":  "2026-12-26T21:36:12Z",
         "Title":  "God Mod Companion 4.0.0.0 is out",
