@@ -2,6 +2,36 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-27-dduck-2-3-0-2",
+      "PublishedUtc": "2026-12-27T06:50:15Z",
+      "Title": "Deep Ducking 2.3.0.2 fixes combat startup",
+      "AffectedPluginIds": [],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Deep Ducking recognizes the Boss Mod Reborn backend bundled in God Mod Companion. If preset preparation fails, retry after cleanup without reloading the plugin.",
+            "Update Deep Ducking in Dalamud, then update its Access package through Aethertek Plugin Manager. https://github.com/McVaxius/dduck-public/releases/tag/v2.3.0.2"
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "2026-12-27-gmc-4-1-0-3",
+      "PublishedUtc": "2026-12-27T06:46:08Z",
+      "Title": "God Mod Companion 4.1.0.3 adds the compact mini window",
+      "AffectedPluginIds": [],
+      "Sections": [
+        {
+          "Heading": "Added",
+          "Items": [
+            "Open the mini with /gmc mini while using the bundled combat backend. Choose encounter variants, control AI and movement, and manage presets and cooldown plans.",
+            "Update God Mod Companion through Dalamud stable. https://github.com/McVaxius/BMRVariantLoader-Public/releases/tag/v4.1.0.3"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-26-god-mod-companion-4-1-0-1",
       "PublishedUtc": "2026-12-27T01:34:50Z",
       "Title": "God Mod Companion 4.1.0.1 adds unified AI controls",
