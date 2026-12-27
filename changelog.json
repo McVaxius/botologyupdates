@@ -2,6 +2,37 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-27-dduck-2-3-1-0",
+      "PublishedUtc": "2026-12-27T18:25:08Z",
+      "Title": "Deep Ducking 2.3.1.0 adds combat diagnostics",
+      "AffectedPluginIds": [],
+      "Sections": [
+        {
+          "Heading": "Added",
+          "Items": [
+            "Enable combat diagnostics in Settings > Diagnostics to capture facing, movement holds and auto-attacks. The option is off by default and requires God Mod Companion 4.1.1.0 or later.",
+            "An in-game warning stays visible during capture. Use Disable combat diagnostics to stop and Copy / ZIP Dalamud log to export the capture.",
+            "Update Deep Ducking in Dalamud, then update its Access package through Aethertek Plugin Manager. https://github.com/McVaxius/dduck-public/releases/tag/v2.3.1.0"
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "2026-12-27-gmc-4-1-1-0",
+      "PublishedUtc": "2026-12-27T18:25:08Z",
+      "Title": "God Mod Companion 4.1.1.0 supports Deep Ducking diagnostics",
+      "AffectedPluginIds": [],
+      "Sections": [
+        {
+          "Heading": "Added",
+          "Items": [
+            "The bundled combat backend records facing and auto-attack decisions only during a diagnostics capture enabled in Deep Ducking 2.3.1.0 or later. The trace is off by default.",
+            "Update God Mod Companion through Dalamud stable. https://github.com/McVaxius/BMRVariantLoader-Public/releases/tag/v4.1.1.0"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-27-dduck-2-3-0-2",
       "PublishedUtc": "2026-12-27T06:50:15Z",
       "Title": "Deep Ducking 2.3.0.2 fixes combat startup",
