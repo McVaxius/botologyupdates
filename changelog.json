@@ -2,6 +2,23 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-28-dad-2-2-0-3",
+      "PublishedUtc": "2026-12-28T11:49:05Z",
+      "Title": "DAD 2.2.0.3 adds the Daily Rotation planning core",
+      "AffectedPluginIds": [
+        "dad"
+      ],
+      "Sections": [
+        {
+          "Heading": "Added",
+          "Items": [
+            "The Daily Rotation backend calculates candidate parties, roulette order, and time budgets using roster and daily reward evidence.",
+            "Get DAD 2.2.0.3 from its Dalamud repository. https://github.com/McVaxius/dad/releases/tag/v2.2.0.3"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-28-dad-2-2-0-2",
       "PublishedUtc": "2026-12-28T10:40:14Z",
       "Title": "DAD 2.2.0.2 fixes scheduled roulette retries",
