@@ -2,6 +2,23 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-28-dad-2-2-0-2",
+      "PublishedUtc": "2026-12-28T10:40:14Z",
+      "Title": "DAD 2.2.0.2 fixes scheduled roulette retries",
+      "AffectedPluginIds": [
+        "dad"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "DAD can finish party cleanup and continue the retry when a scheduled roulette exits before the scheduler records its handoff.",
+            "Get DAD 2.2.0.2 from its Dalamud repository. https://github.com/McVaxius/dad/releases/tag/v2.2.0.2"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-27-dduck-2-3-2-0",
       "PublishedUtc": "2026-12-27T22:47:41Z",
       "Title": "Deep Ducking 2.3.2.0 fixes combat sight and Traverse forms",
