@@ -2,6 +2,21 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-29-gmc-4-1-1-1-testing",
+      "PublishedUtc": "2026-12-29T18:18:34Z",
+      "Title": "God Mod Companion 4.1.1.1 testing adds caster stack positioning",
+      "AffectedPluginIds": [],
+      "Sections": [
+        {
+          "Heading": "Added",
+          "Items": [
+            "The bundled backend can move a caster targeted by a party stack toward a safe healer bubble, then toward melee range. Enable the preference in Automovement or override it in the Automatic movement preset. The global setting starts off.",
+            "https://github.com/McVaxius/BMRVariantLoader-Public/releases/tag/testing-v4.1.1.1"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-29-fren-rider-4-4-0-2",
       "PublishedUtc": "2026-12-29T18:18:30Z",
       "Title": "Fren Rider 4.4.0.2 shows the active combat backend",
