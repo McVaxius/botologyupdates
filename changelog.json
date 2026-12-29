@@ -2,6 +2,74 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-29-fren-rider-4-4-0-3",
+      "PublishedUtc": "2026-12-29T22:33:25Z",
+      "Title": "Fren Rider 4.4.0.3 fixes optional combat command messages",
+      "AffectedPluginIds": [
+        "frenrider"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Fren Rider skips /rotation when Rotation Solver Reborn or its command is unavailable and skips /cbt when Automaton or its command is unavailable.",
+            "https://github.com/McVaxius/FrenRider/releases/tag/v4.4.0.3"
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "2026-12-29-dad-2-2-0-4",
+      "PublishedUtc": "2026-12-29T22:33:25Z",
+      "Title": "DAD 2.2.0.4 fixes rotation cleanup messages",
+      "AffectedPluginIds": [
+        "dad"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "DAD skips /rotation cancel when a duty completes and Rotation Solver Reborn or its command is unavailable.",
+            "https://github.com/McVaxius/dad/releases/tag/v2.2.0.4"
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "2026-12-29-mogtome-4-5-0-2",
+      "PublishedUtc": "2026-12-29T22:33:25Z",
+      "Title": "MogTome 4.5.0.2 fixes rotation cleanup messages",
+      "AffectedPluginIds": [
+        "mogtome"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "MogTome skips /rotation cancel when a duty stops or ends and Rotation Solver Reborn or its command is unavailable.",
+            "https://github.com/McVaxius/MOGTOME/releases/tag/v4.5.0.2"
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "2026-12-29-loot-goblin-1-1-1-31",
+      "PublishedUtc": "2026-12-29T22:33:25Z",
+      "Title": "Loot Goblin 1.1.1.31 fixes rotation command messages",
+      "AffectedPluginIds": [
+        "lootgoblin"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Loot Goblin skips /rotation triggers when Rotation Solver Reborn or its command is unavailable and continues processing the other triggers.",
+            "https://github.com/McVaxius/LootGoblin/releases/tag/v1.1.1.31"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-29-vermaxion-3-2-0-1",
       "PublishedUtc": "2026-12-29T22:32:44Z",
       "Title": "VERMAXION 3.2.0.1 fixes Crewcible with God Mod Companion",
