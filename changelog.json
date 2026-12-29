@@ -2,6 +2,23 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-28-dps-4-0-0-6",
+      "PublishedUtc": "2026-12-29T03:36:02Z",
+      "Title": "DPS 4.0.0.6 moves Crowd Suppression to debug mode",
+      "AffectedPluginIds": [
+        "dhog_potato_system"
+      ],
+      "Sections": [
+        {
+          "Heading": "Updated",
+          "Items": [
+            "Crowd Suppression starts off even for profiles that previously enabled it. /dps debug shows the Crowd tab, hotkey, and DTR action. /dps debug off restores actors hidden by DPS.",
+            "Get DPS 4.0.0.6 from its Dalamud repository. https://github.com/McVaxius/DPS/releases/tag/v4.0.0.6"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-28-dad-2-2-0-3",
       "PublishedUtc": "2026-12-28T11:49:05Z",
       "Title": "DAD 2.2.0.3 adds the Daily Rotation planning core",
