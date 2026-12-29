@@ -2,6 +2,21 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-29-dduck-2-3-2-1",
+      "PublishedUtc": "2026-12-29T06:13:16Z",
+      "Title": "Deep Ducking 2.3.2.1 fixes solo entry in Heaven-on-High and Eureka Orthos",
+      "AffectedPluginIds": [],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Deep Ducking now advances the solo-entry warnings from Kyusei in Heaven-on-High and Khatun in Eureka Orthos so entry can continue through the usual confirmation and floor selection.",
+            "This fix requires Deep Ducking Access 2.3.2.1. https://github.com/McVaxius/dduck-public/releases/tag/v2.3.2.1"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-28-dps-4-0-0-6",
       "PublishedUtc": "2026-12-29T03:36:02Z",
       "Title": "DPS 4.0.0.6 moves Crowd Suppression to debug mode",
