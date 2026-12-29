@@ -2,6 +2,23 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-29-fren-rider-4-4-0-1",
+      "PublishedUtc": "2026-12-29T17:52:55Z",
+      "Title": "Fren Rider 4.4.0.1 fixes God Mod Companion detection",
+      "AffectedPluginIds": [
+        "frenrider"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Fren Rider uses the BossMod Reborn backend bundled with God Mod Companion when GodMod is absent. Existing GodMod selections work with that setup.",
+            "https://github.com/McVaxius/FrenRider/releases/tag/v4.4.0.1"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-29-dduck-2-3-2-1",
       "PublishedUtc": "2026-12-29T06:13:16Z",
       "Title": "Deep Ducking 2.3.2.1 fixes solo entry in Heaven-on-High and Eureka Orthos",
