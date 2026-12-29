@@ -2,6 +2,23 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-29-fren-rider-4-4-0-2",
+      "PublishedUtc": "2026-12-29T18:18:30Z",
+      "Title": "Fren Rider 4.4.0.2 shows the active combat backend",
+      "AffectedPluginIds": [
+        "frenrider"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Under Combat, Fren Rider now identifies God Mod Companion when its BossMod Reborn backend is active. Choose GodMod / GMC in Rotation Plugin. Casting status highlights the providers that are available or need attention.",
+            "https://github.com/McVaxius/FrenRider/releases/tag/v4.4.0.2"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-29-ads-2-4-0-1",
       "PublishedUtc": "2026-12-29T18:06:26Z",
       "Title": "AI Duty Solver 2.4.0.1 adds interaction positions",
