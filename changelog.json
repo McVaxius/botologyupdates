@@ -2,6 +2,23 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-29-ads-2-4-0-1",
+      "PublishedUtc": "2026-12-29T18:06:26Z",
+      "Title": "AI Duty Solver 2.4.0.1 adds interaction positions",
+      "AffectedPluginIds": [
+        "ai_duty_solver"
+      ],
+      "Sections": [
+        {
+          "Heading": "Added",
+          "Items": [
+            "Enter world XYZ in Coords on a Required or Expendable object rule. ADS walks to that spot before interacting and uses the same spot for retries. Leave XYZ blank to use the normal approach.",
+            "https://github.com/McVaxius/ADS/releases/tag/v2.4.0.1"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-29-fren-rider-4-4-0-1",
       "PublishedUtc": "2026-12-29T17:52:55Z",
       "Title": "Fren Rider 4.4.0.1 fixes God Mod Companion detection",
