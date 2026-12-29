@@ -2,6 +2,24 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2026-12-29-vermaxion-3-2-0-1",
+      "PublishedUtc": "2026-12-29T22:32:44Z",
+      "Title": "VERMAXION 3.2.0.1 fixes Crewcible with God Mod Companion",
+      "AffectedPluginIds": [
+        "vermaxion"
+      ],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "Crewcible now recognizes God Mod Companion and its bundled BossMod Reborn backend as one combat provider. Setup still warns when two separate combat backends are active.",
+            "VERMAXION skips optional /rotation commands during startup and Crewcible cleanup when Rotation Solver Reborn or its command is unavailable.",
+            "https://github.com/McVaxius/VERMAXION/releases/tag/v3.2.0.1"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-29-gmc-4-1-1-1-testing",
       "PublishedUtc": "2026-12-29T18:18:34Z",
       "Title": "God Mod Companion 4.1.1.1 testing adds caster stack positioning",
