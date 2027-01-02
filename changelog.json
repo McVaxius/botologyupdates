@@ -2,6 +2,66 @@
   "SchemaVersion": 1,
   "Releases": [
     {
+      "Id": "2027-01-02-dps-4-0-0-7",
+      "PublishedUtc": "2027-01-02T17:52:24Z",
+      "Title": "Dhog Potato System 4.0.0.7",
+      "AffectedPluginIds": ["dhog_potato_system"],
+      "Sections": [
+        {
+          "Heading": "Updated",
+          "Items": [
+            "DPS waits for character login before applying saved graphics effects. To apply them at the title screen, enable Turn on all DPS features on load at the top of the main window.",
+            "https://github.com/McVaxius/DPS/releases/tag/v4.0.0.7"
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "2027-01-02-krangler-2-0-0-24",
+      "PublishedUtc": "2027-01-02T17:51:33Z",
+      "Title": "Krangler 2.0.0.24",
+      "AffectedPluginIds": ["krangler"],
+      "Sections": [
+        {
+          "Heading": "Updated",
+          "Items": [
+            "Imaginary Fren wanders nearby when you stand still and follows you again when you move.",
+            "https://github.com/McVaxius/Krangler/releases/tag/v2.0.0.24"
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "2027-01-02-fren-rider-4-4-0-8",
+      "PublishedUtc": "2027-01-02T17:19:01Z",
+      "Title": "Fren Rider 4.4.0.8",
+      "AffectedPluginIds": ["frenrider"],
+      "Sections": [
+        {
+          "Heading": "Added",
+          "Items": [
+            "If your Fren is riding as a passenger, Fren Rider asks you to select the mount driver if you want to ride along. Following continues while you review the selection.",
+            "https://github.com/McVaxius/FrenRider/releases/tag/v4.4.0.8"
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "2027-01-02-fren-rider-4-4-0-7",
+      "PublishedUtc": "2027-01-02T15:57:36Z",
+      "Title": "Fren Rider 4.4.0.7",
+      "AffectedPluginIds": ["frenrider"],
+      "Sections": [
+        {
+          "Heading": "Fixed",
+          "Items": [
+            "If the in-duty Return confirmation stays hidden after three checks, Fren Rider tries the revive notification and repeats the attempt if the confirmation still fails to appear.",
+            "https://github.com/McVaxius/FrenRider/releases/tag/v4.4.0.7"
+          ]
+        }
+      ]
+    },
+    {
       "Id": "2026-12-29-fren-rider-4-4-0-3",
       "PublishedUtc": "2026-12-29T22:33:25Z",
       "Title": "Fren Rider 4.4.0.3 fixes optional combat command messages",
